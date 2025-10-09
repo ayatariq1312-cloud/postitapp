@@ -227,7 +227,7 @@ body {
   height: 200px;
 }
 
-header {
+.header {
   display: flex;
 
   align-items: center; /* Vertically align items */
@@ -258,6 +258,7 @@ header {
 .nav a:hover {
   color: #007bff; /* Change color on hover (optional) */
 }
+
 .nav-link a {
   color: inherit;
 

@@ -1,73 +1,63 @@
-import logo from "../Images/logo-t.png";
-import { Link } from "react-router-dom";
+import loginimage from "../Images/loginImage.jpg";
 import "../App.css";
-import React from "react";
 import {
+  Button,
+  Col,
+  Label,
   Container,
   Row,
-  Col,
-  Form,
   FormGroup,
-  Label,
   Input,
-  Button,
+  Form,
 } from "reactstrap";
-
+import { Link } from "react-router-dom";
 const Login = () => {
   return (
-    <div>
-      <Container className="mt-5">
-        <Form>
-          {/* Row 1: Logo */}
-          <Row className="justify-content-center mb-4">
-            <Col md={6} className="text-center">
-              <img
-                src={logo} // Replace with your actual logo path
-                alt="Logo"
-                style={{ maxWidth: "150px", height: "auto" }}
+    <Container>
+      <Form>
+        <Row>
+          <Col md={3}>
+            <FormGroup>
+              <Label for="email">Email</Label>
+              <Input
+                id="email"
+                name="email"
+                placeholder="Enter your Email"
+                type="email"
               />
-            </Col>
-          </Row>
+            </FormGroup>
+          </Col>
+        </Row>
 
-          {/* Row 2: Email Input */}
-          <Row className="justify-content-center mb-3">
-            <Col md={6}>
-              <FormGroup>
-                <Label for="email">Email</Label>
-                <Input
-                  type="email"
-                  name="email"
-                  id="email"
-                  placeholder="Enter your email"
-                />
-              </FormGroup>
-            </Col>
-          </Row>
+        <Row>
+          <Col md={3}>
+            <FormGroup>
+              <Label for="password">Password</Label>
+              <Input
+                id="password"
+                name="password"
+                placeholder="Enter you password"
+                type="password"
+              />
+            </FormGroup>
+          </Col>
+        </Row>
 
-          {/* Row 3: Password Input and Login Button */}
-          <Row className="justify-content-center">
-            <Col md={6}>
-              <FormGroup>
-                <Label for="password">Password</Label>
-                <Input
-                  type="password"
-                  name="password"
-                  id="password"
-                  placeholder="Enter your password"
-                />
-              </FormGroup>
-              <Button color="primary" block>
-                Login
-              </Button>
-              {/* Link to Register */}
-              <p className="smalltext mt-3 text-center">
-                No Account? <Link to="/register">Sign Up now.</Link>
-              </p>
-            </Col>
-          </Row>
-        </Form>
-      </Container>
-    </div>
+        <Row>
+          <Col md={3}>
+            <Button>Login</Button>
+          </Col>
+        </Row>
+
+        <Row>
+          <Col md={3}>
+            <p className="smalltext">
+              No Account? <Link to="/register">Sign Up now.</Link>
+            </p>
+          </Col>
+        </Row>
+      </Form>
+    </Container>
   );
 };
 

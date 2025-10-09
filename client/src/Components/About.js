@@ -1,7 +1,7 @@
 const About = () => {
   return (
     <div>
-      <h1>Aya</h1>
+      <h2>Jasmine</h2>
     </div>
   );
 };

@@ -1,6 +1,7 @@
-import logo from "../Images/logo-t.png";
 import { Navbar, Nav, NavItem, NavLink } from "reactstrap";
+import logo from "../Images/logo-t.png";
 import { Link } from "react-router-dom";
+
 const Header = () => {
   return (
     <div>
@@ -11,12 +12,12 @@ const Header = () => {
           </NavItem>
           <NavItem>
             <NavLink active href="#">
-              <Link to="/Login">Home</Link>
+              <Link to="/">Home</Link>
             </NavLink>
           </NavItem>
 
           <NavItem>
-            <NavLink href="#">Profile</NavLink>
+            <NavLink href="/Login">Profile</NavLink>
           </NavItem>
 
           <NavItem>
